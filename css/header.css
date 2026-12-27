@@ -1,3 +1,7 @@
+address {
+  font-style: normal;
+}
+
 .logo {
   font-family: "Raleway", sans-serif;
   font-weight: 700;
@@ -23,7 +27,8 @@
   text-decoration: none;
 }
 
-.nav-menu:hover {
+.nav-menu:hover,
+:focus {
   color: #404bbf;
 }
 
@@ -37,6 +42,7 @@
   text-decoration: none;
 }
 
-.contacts:hover {
+.contacts:hover,
+:focus {
   color: #404bbf;
 }

@@ -2,6 +2,21 @@
   background: #2e2f42;
 }
 
+.logo {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #f4f4fd;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #4d5ae5;
+}
+
 .footer-desc {
   font-family: "Roboto", sans-serif;
   font-weight: 400;
