@@ -2,6 +2,10 @@
   background: #f4f4fd;
 }
 
+.bg-member {
+  background: #fff;
+}
+
 .team-member {
   font-family: "Roboto", sans-serif;
   font-weight: 500;
