@@ -27,8 +27,11 @@ address {
   text-decoration: none;
 }
 
-.nav-menu:hover,
-:focus {
+.nav-menu:hover {
+  color: #404bbf;
+}
+
+.nav-menu:focus {
   color: #404bbf;
 }
 
@@ -42,7 +45,10 @@ address {
   text-decoration: none;
 }
 
-.contacts:hover,
-:focus {
+.contacts:hover {
+  color: #404bbf;
+}
+
+.contacts:focus {
   color: #404bbf;
 }
